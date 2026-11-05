@@ -98,10 +98,13 @@ body {
   color: var(--text-color);
   line-height: 1.45;/* fontCSS insertion starts here */
 font-family: "Century Supra B", "Helvetica Neue", Helvetica, Arial, sans-serif;
-font-size: 15pt;
+font-size: 16pt;
 /* fontCSS insertion ends here   */
 }
 img { max-width: 100%; border: 4px solid gray; }
+video { max-width: 100%; }
+audio { margin-left: 2em }
+img.no-border { max-width: 100%; border: 0; }
 /* body { max-width: 33em; margin: 0 auto; float: none; } */
 p {
     margin-top: 0.2em;
@@ -138,24 +141,50 @@ aside {
   }
 }
 blockquote {
-  border-left: 0.4em solid #999;
-  margin-left: 0;
-  padding-left: 1em;
+    margin: 0.25em 0;
+    padding: 0.35em 40px;
+    line-height: 1.45;
+    position: relative;
+}
+
+blockquote:before {
+    display: block;
+    padding-left: 10px;
+    content: "\201C";
+    font-size: 80px;
+    position: absolute;
+    left: -20px;
+    top: -20px;
+    color: var(--highlight-color);
+}
+blockquote.attribution-following {
+    margin-bottom: 0;
 }
 .quote-from {
-    margin-block-start: 0.1rem;
-    margin-block-end: 0.5rem;
-    margin: 0.1rem 0 0.5rem 0;
-    padding: 0.25rem 2.6em;
+    margin: 0 0 1.5em 40px;
+    padding: 0 40px 0.25em 1.3em;
     line-height: 1.45;
     position: relative;
 }
 .quote-from:before {
     display: block;
-    padding-left: 1.4em;
+    padding-left: 0;
     content: "\2014";
     position: absolute;
     left: 0;
+}
+figure.notenik-quote-attrib {
+    margin-left: 2em;
+    margin-right: 2em;
+    margin-bottom: 2em;
+}
+figure.notenik-quote-attrib blockquote {
+  border-left: none;
+  margin-left: 0;
+  padding-left: 0;
+}
+figure.notenik-quote-attrib figcaption {
+    text-align: right;
 }
 figure {
   margin-left: 0.2em;
@@ -191,6 +220,10 @@ p.nnk-tags {
         width: 100%;
         text-align: right;
         clear: both;
+}
+ul ul {
+    margin-block-start: 0;
+    margin-block-end: 0.8em;
 }
 ul.checklist { list-style-type: none; }
 ul.tags-list { list-style-type: none; }
@@ -555,7 +588,58 @@ nav.nnk-nav ul li {
 nav.nnk-nav ul li a {
     text-decoration: none;
     border-bottom: none;
-}/* Generated CSS for headings follows. */
+}
+
+div.slide {
+    max-width: 40em;
+}
+
+h1.pitch {
+    margin-top: 4em;
+    margin-bottom: 6em;
+}
+
+hr.pitch-divider-1 {
+    border-width: 2px;
+}
+
+main.pitch {
+    min-height: 25em;
+}
+
+div.left-right-center {
+    display: flex;
+    justify-content: space-between;
+}
+
+div.content-container {
+    display: flex;
+}
+
+div.content-item {
+  flex-grow: 1;
+}
+
+div.content-item + div.content-item { 
+  margin-left: 2%; 
+}
+
+div.top-divider {
+    display: flex;
+}
+
+div.top-divider-hr {
+  flex-grow: 1;
+}
+
+div.top-divider-links {
+  flex-grow: 0;
+}
+
+div.top-divider-hr + div.top-divider-links { 
+  margin-left: 2%; 
+}
+/* Generated CSS for headings follows. */
 h1, h2, h3, h4, h5, h6 {
     font-family: "Heliotrope 3", Helvetica, Arial, sans-serif;
     font-weight: 400;
@@ -564,7 +648,7 @@ h1, h2, h3, h4, h5, h6 {
     font-style: normal;
 }
 h1 {
-    text-align: center;
+    text-align: left;
     font-size: 2.0em;
 }
 h2 {
@@ -589,9 +673,9 @@ h6 {
 }
 
 body { margin-left: 20px; } 
-.column { display:inline-block; width: 240px; vertical-align: top; }
-h2 { font-weight: 600; margin-top: 10pt; margin-bottom: 4pt; font-size: 15pt; line-height: normal; }
-p { font-size: 15pt; margin-top: 0pt; margin-bottom: 4pt; font-weight: 500; }
+.column { display:inline-block; width: 250px; vertical-align: top; }
+h2 { font-weight: 600; margin-top: 10pt; margin-bottom: 4pt; font-size: 16pt; line-height: normal; }
+p { font-size: 16pt; margin-top: 0pt; margin-bottom: 4pt; font-weight: 500; }
 a:link { text-decoration: none; }
 a:visited { text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -636,6 +720,8 @@ a:active { text-decoration: underline; }
 <p><a href="http://www.capitalone.com">Capital One</a></p>
 
 <p><a href="https://creditcards.chase.com/marriott/cardmember/boundless">Marriott BonVoy Chase</a></p>
+
+<p><a href="https://app.monarch.com">Monarch Money</a></p>
 
 <p><a href="https://www.paypal.com">PayPal</a></p>
 
@@ -684,8 +770,6 @@ a:active { text-decoration: underline; }
 <p><a href="https://www.washingtonpost.com">The Washington Post</a></p>
 
 <h2>Practopian</h2>
-
-<p><a href="https://buttondown.email/">ButtonDown</a></p>
 
 <p><a href="https://medium.com">Medium</a></p></div>
 
@@ -749,9 +833,9 @@ a:active { text-decoration: underline; }
 
 <p><a href="https://my.a2hosting.com">A2 Hosting</a></p>
 
-<p><a href="http://www.fastmail.com">FastMail</a></p>
+<p><a href="https://buttondown.com/home">ButtonDown</a></p>
 
-<p><a href="https://ghost.org">Ghost</a></p>
+<p><a href="http://www.fastmail.com">FastMail</a></p>
 
 <p><a href="https://search.google.com/search-console">Google Search Console</a></p>
 
@@ -762,8 +846,6 @@ a:active { text-decoration: underline; }
 <h2>Web Sites I Maintain</h2>
 
 <p><a href="https://abouthumans.net">About Humans</a></p>
-
-<p><a href="https://beliefsystem21c.org">Belief System 21c</a></p>
 
 <p><a href="https://hbowie.net/">HBowie.net</a></p>
 
@@ -779,7 +861,9 @@ a:active { text-decoration: underline; }
 
 <p><a href="https://www.reasontorock.com/">ReasonToRock.com</a></p>
 
-<p><a href="https://www.softdevbigideas.com">Soft Dev Big Ideas</a></p></div>
+<p><a href="https://www.softdevbigideas.com">Soft Dev Big Ideas</a></p>
+
+<p><a href="https://saseattle.org">Sunday Assembly Seattle</a></p></div>
 </div>
 </div>
 </body>

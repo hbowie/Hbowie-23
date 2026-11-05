@@ -1,30 +1,30 @@
-Work Title: <title> 
+Work Title: <title>
 
-Tags: <tags> 
+Tags: <tags>
 
-Author: <lookup: authors> 
+Author: <lookup: authors>
 
-Work Type: <work-type> 
+Work Type: <worktype>
 
-Work Minor Title:  
+Work Minor Title: 
 
-Work Date: <date> 
+Work Date: <date>
 
-Work Link: <link> 
+Work Link: <link>
 
-Work ID:  
+Work ID: 
 
-Work Rights:  
+Work Rights: 
 
-Work Rights Holder:  
+Work Rights Holder: 
 
-Publisher:  
+Publisher: 
 
-Publisher City:  
+Publisher City: 
 
 Status: 0 - Interested; 2 - Acquired; 4 - Reading Now; 6 - Finished; 8 - Gave Up; 9 - Dispositioned; 
 
-Form: <pick-from: Apple Book, ePub, Kindle, hardback, paperback >
+Form: <pickfrom: Apple Book, Kindle, ePub, hardback, paperback >
 
 Access Link: <link>
 
@@ -32,9 +32,9 @@ Date Read: <date>
 
 Rating: <rank: 1 - terrible; 2 - disappointing; 3 - ok; 4 - great; 5 - fave; >
 
-Disposition: <pick-from: passed on, retained, >
+Disposition: <pickfrom: passed on, retained >
 
 Timestamp: 
 
-Work Notes: <body> 
+Work Notes: <body>
 

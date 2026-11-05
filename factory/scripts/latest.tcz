@@ -16,3 +16,5 @@ template	open			/Users/hbowie/Sites/HBowie-23/factory/templates/latest-include.h
 template	generate			
 template	open			/Users/hbowie/Sites/HBowie-23/factory/templates/latest-original.html
 template	generate			
+template	open			/Users/hbowie/Sites/HBowie-23/factory/templates/all-original.html
+template	generate			

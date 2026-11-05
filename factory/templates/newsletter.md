@@ -28,12 +28,6 @@ Listening Options:
 
 =$body$=
 
-<?if "=$komments-link$=" ?>
-----
-
-If you'd like to comment on this post, or see what others might have said about it, then [click here](=$komments-link$=). 
-
-<?endif?>
 <?if "=$news-outro$=" ?>
 ----
 

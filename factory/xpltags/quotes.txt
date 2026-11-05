@@ -37,6 +37,7 @@ art	art.html	4	quotes	The divine literatus	Walt Whitman
 art	art.html	4	quotes	The dullness of fact	Isaac Asimov
 art	art.html	4	quotes	Enemies of Art and Artist	Henry Miller
 art	art.html	4	quotes	Excitement from Art	Anthony Burgess
+art	art.html	4	quotes	Her life was saved by rock and roll	Lou Reed
 art	art.html	4	quotes	Human psychology will never be fully explained	Adam Gopnik
 art	art.html	4	quotes	The Inner Life of the Artist	Edward Hopper
 art	art.html	4	quotes	The language of religion and poetry	Niels Bohr
@@ -240,6 +241,7 @@ cultural evolution	cultural-evolution.html	4	quotes	The Awesome Power of Culture
 cultural evolution	cultural-evolution.html	4	quotes	Belief is the end of Observation	Milton Glaser
 cultural evolution	cultural-evolution.html	4	quotes	Between-group selection became the primary evolutionary force	David Sloan Wilson
 cultural evolution	cultural-evolution.html	4	quotes	the biological evolution of Homo sapiens was usurped by socio-cultural evolution	Jürgen Klüver
+cultural evolution	cultural-evolution.html	4	quotes	Boundless self-creation in a post-natural world	Paul Kingsnorth
 cultural evolution	cultural-evolution.html	4	quotes	The brightest goat in the herd	Yuval Noah Harari
 cultural evolution	cultural-evolution.html	4	quotes	Changing the World	Margaret Mead
 cultural evolution	cultural-evolution.html	4	quotes	Chaos and Mediocrity	Joe Boyd
@@ -311,6 +313,7 @@ dance	dance.html	4	quotes	You can't dance cheerfully	Rex Stout
 death	death.html	4	quotes	Dying is a very dull, dreary affair	W. Somerset Maugham
 democracy	democracy.html	4	quotes	An agenda of ambition and hope	Emmanuel Macron
 democracy	democracy.html	4	quotes	Americans' faith in democracy is at a record low	Leah Greenberg and Ezra Levin
+democracy	democracy.html	4	quotes	A contest between intelligence and ignorance	Ulysses S. Grant
 democracy	democracy.html	4	quotes	The Credibility of a Comedian	Jon Stewart
 democracy	democracy.html	4	quotes	Crosscutting Alliances	Steven Levitsky and Daniel Ziblatt
 democracy	democracy.html	4	quotes	Democracy has done more good than any other form of government.	Will Durant
@@ -352,6 +355,7 @@ economics	economics.html	4	quotes	Economies that enable us to thrive	Kate Rawort
 economics	economics.html	4	quotes	People's perceptions of affordability	Paul Krugman
 education	education.html	4	quotes	An agenda of ambition and hope	Emmanuel Macron
 education	education.html	4	quotes	Conscious Improvement for the Masses	Edward Luce
+education	education.html	4	quotes	A contest between intelligence and ignorance	Ulysses S. Grant
 education	education.html	4	quotes	Cost of Education	Derek Bok
 education	education.html	4	quotes	Defending the pursuit of learning	John F. Kennedy
 education	education.html	4	quotes	Education demands a certain daring	James Baldwin
@@ -483,6 +487,7 @@ humanism	humanism.html	4	quotes	Art presents us with a window into the minds of 
 humanism	humanism.html	4	quotes	The center of every man's existence is a dream	G. K. Chesterton
 humanism	humanism.html	4	quotes	Chimps and Humans	Carl Sagan and Ann Druyan
 humanism	humanism.html	4	quotes	Cockpits with Instruments Controlled by Gremlins	Robert D. Austin
+humanism	humanism.html	4	quotes	A giddy mass of waltzing things	Samantha Harvey
 humanism	humanism.html	4	quotes	God and Morality	Frans de Waal
 humanism	humanism.html	4	quotes	Her faith had twisted very early in her childhood	Lauren Groff
 humanism	humanism.html	4	quotes	Imagination is not a means of making money	Ursula K. Le Guin
@@ -573,6 +578,7 @@ liberty	liberty.html	4	quotes	An agenda of ambition and hope	Emmanuel Macron
 liberty	liberty.html	4	quotes	Between Stimulus and Response	Rollo May
 liberty	liberty.html	4	quotes	The Challenge of Swing	Wynton Marsalis
 liberty	liberty.html	4	quotes	Cockpits with Instruments Controlled by Gremlins	Robert D. Austin
+liberty	liberty.html	4	quotes	A contest between intelligence and ignorance	Ulysses S. Grant
 liberty	liberty.html	4	quotes	The Extent of Freedom in All of its Dimensions	Anthony M. Kennedy
 liberty	liberty.html	4	quotes	The first condition of freedom is its limitation	Will Durant
 liberty	liberty.html	4	quotes	Freedom of Expression in Business	Tom Peters and Robert H. Waterman Jr.
@@ -728,6 +734,7 @@ science	science.html	4	quotes	Art, Science and Empire	William Blake
 science	science.html	4	quotes	Chimps and Humans	Carl Sagan and Ann Druyan
 science	science.html	4	quotes	Discoveries and Inventions	Abraham Lincoln
 science	science.html	4	quotes	The exercise of the intellect	Alexis de Tocqueville
+science	science.html	4	quotes	A giddy mass of waltzing things	Samantha Harvey
 science	science.html	4	quotes	Human psychology will never be fully explained	Adam Gopnik
 science	science.html	4	quotes	The Mysterious	Albert Einstein
 science	science.html	4	quotes	Notions to Explain Nature	Baruch Spinoza
@@ -740,6 +747,7 @@ science	science.html	4	quotes	When you can measure what you are speaking about	L
 society	society.html	4	quotes	All of us are trim tabs	Jeff Bridges
 society	society.html	4	quotes	The American cult of the individual	Wade Davis
 society	society.html	4	quotes	A beast or a god	Aristotle
+society	society.html	4	quotes	Boundless self-creation in a post-natural world	Paul Kingsnorth
 society	society.html	4	quotes	Capitalism as a Market Society	Yanis Varoufakis
 society	society.html	4	quotes	Capitalism works best in societies where there are high levels of trust	Edward Luce
 society	society.html	4	quotes	Ceremonies are designed to	Sebastian Junger

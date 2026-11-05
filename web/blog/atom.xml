@@ -5,8 +5,162 @@
 	<link rel="alternate" type="text/html" href="https://hbowie.net/blog/"/>
 	<link rel="self" type="application/atom+xml" href="https://hbowie.net/blog/atom.xml"/>
 	<id>https://hbowie.net/blog/atom.xml</id>
-	<updated>2026-05-01T16:56:24Z</updated>
+	<updated>2026-11-04T23:04:53Z</updated>
 	<rights>Creative Commons Attribution-ShareAlike 4.0 International</rights>
+	<entry>
+		<title>
+			Finished reading *Country People* by Daniel Mason
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/finished-reading-country-people-by-daniel-mason.html"/>
+	  <id>https://hbowie.net/blog/finished-reading-country-people-by-daniel-mason</id>
+	  <published>2026-10-23T12:00:00Z</published>
+	  <updated>2026-10-23T21:48:06Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>I really enjoyed this book about an English professor moving to rural Vermont with his more accomplished wife. Lots of interesting characters, and curious actions. Very quirky, but also substantial. </p> 
+		  <p>rating: &#9733;&#9733;&#9733;&#9733;&#9733;</p>
+		  <p><a href="https://www.penguinrandomhouse.com/books/817742/country-people-a-gma-book-club-pick-by-daniel-mason/">www.penguinrandomhouse.com/books/817742/country-people-a-...</a></p>
+		  <p>#Books</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			Reason to Rock Refresh Published
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/reason-to-rock-refresh-published.html"/>
+	  <id>https://hbowie.net/blog/reason-to-rock-refresh-published</id>
+	  <published>2026-08-14T12:00:00Z</published>
+	  <updated>2026-08-14T14:54:07Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>My venerable Reason to Rock web book has had a refresh. Now a quarter of a century old, the new look is a bit more streamlined and modern. And all produced directly out of Notenik, via the Export as Web Site function, with all content converted from Textile to Markdown. </p> 
+		  <p><a href="https://www.reasontorock.com">www.reasontorock.com</a></p>
+		  <p>#Notenik #Songs #Web</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			Released Notenik Version 19.5.0
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-19-5-0.html"/>
+	  <id>https://hbowie.net/blog/released-notenik-version-19-5-0</id>
+	  <published>2026-08-12T12:00:00Z</published>
+	  <updated>2026-08-14T14:54:25Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>Added the ability to link from one Note to another using a field, plus the generation of redirects, plus auto-linking to available favicon files. </p> 
+		  <p><a href="https://notenik.app/kb/version-19.5.0.html">notenik.app/kb/version-19.5.0.html</a></p>
+		  <p>#Notenik #Pkm</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			Released Notenik Version 19.4.0
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-19-4-0.html"/>
+	  <id>https://hbowie.net/blog/released-notenik-version-19-4-0</id>
+	  <published>2026-07-29T12:00:00Z</published>
+	  <updated>2026-08-01T14:55:54Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>Includes a few nice refinements, including the ability to turn off alternating row colors on the List tab. </p> 
+		  <p><a href="https://notenik.app/kb/version-19.4.0.html">notenik.app/kb/version-19.4.0.html</a></p>
+		  <p>#Notenik #Pkm</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			First Edition of Notenik News is Out!
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/first-edition-of-notenik-news-is-out-.html"/>
+	  <id>https://hbowie.net/blog/first-edition-of-notenik-news-is-out-</id>
+	  <published>2026-07-26T12:00:00Z</published>
+	  <updated>2026-07-26T19:59:41Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>I&#8217;m starting a new email newsletter about all things Notenik. First edition available now. If you&#8217;re interested, don&#8217;t forget to subscribe at news.notenik.app! </p> 
+		  <p><a href="https://news.notenik.app/archive/volume-1-issue-1-text-editor-options/">news.notenik.app/archive/volume-1-issue-1-text-editor-opt...</a></p>
+		  <p>#Notenik #Pkm</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			Released Notenik Version 19.3.0
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-19-3-0.html"/>
+	  <id>https://hbowie.net/blog/released-notenik-version-19-3-0</id>
+	  <published>2026-07-16T12:00:00Z</published>
+	  <updated>2026-07-17T18:53:51Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>Added a new setting to allow the user to choose how to handle a note/collection reload after using one of the Text Edit functions to edit a note/template in an external text editor. Plus some other cool enhancements. </p> 
+		  <p><a href="https://notenik.app/kb/version-19.3.0.html">notenik.app/kb/version-19.3.0.html</a></p>
+		  <p>#Notenik #Pkm</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			It&apos;s Time for the New Centrists
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/its-time-for-the-new-centrists.html"/>
+	  <link rel="alternate" type="image/jpg" href="https://hbowie.net/blog/images/its-time-for-the-new-centrists-balance-istock.jpg"/>
+	  <id>https://hbowie.net/blog/its-time-for-the-new-centrists</id>
+	  <published>2026-07-02T12:00:00Z</published>
+	  <updated>2026-07-02T16:36:42Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>We need the New Centrists to come forward, and rally around these twelve tenets. </p> 
+		  <p><a href="https://hbowie.net/writings/its-time-for-the-new-centrists.html">hbowie.net/writings/its-time-for-the-new-centrists.html</a></p>
+		  <p>#Culture #Politics</p>
+		  ]]>
+	  </content>
+	</entry>
+	<entry>
+		<title>
+			Released Notenik Version 19.2.0
+		</title>
+	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-19-2-0.html"/>
+	  <id>https://hbowie.net/blog/released-notenik-version-19-2-0</id>
+	  <published>2026-06-29T12:00:00Z</published>
+	  <updated>2026-07-01T15:45:32Z</updated>
+	  <author>
+			<name>Herb Bowie</name>
+			<uri>https://hbowie.net/</uri>
+	   </author>
+	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
+		  <![CDATA[<p>A few small fixes and enhancements, including Markdown support for embedded audio and video files. </p> 
+		  <p><a href="https://notenik.app/kb/version-19.2.0.html">notenik.app/kb/version-19.2.0.html</a></p>
+		  <p>#Notenik #Pkm</p>
+		  ]]>
+	  </content>
+	</entry>
 	<entry>
 		<title>
 			Published &quot;Our Cultural Confusion&quot;
@@ -244,159 +398,6 @@
 <p>But please don’t hold that against me. </p> 
 		  <p><a href="https://hbowie.net/writings/my-education-in-racial-superiority.html">hbowie.net/writings/my-education-in-racial-superiority.html</a></p>
 		  <p>#Humanism #Race</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Released Notenik Version 18.4.0
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-18-4-0.html"/>
-	  <id>https://hbowie.net/blog/released-notenik-version-18-4-0</id>
-	  <published>2026-02-10T12:00:00Z</published>
-	  <updated>2026-02-10T19:27:04Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>Provided a way to use subfolders, but specify some that should not be treated as Notenik collections (in response to a user request). Plus some other minor refinements. </p> 
-		  <p><a href="https://notenik.app/kb/version-18.4.0.html">notenik.app/kb/version-18.4.0.html</a></p>
-		  <p>#Notenik #Pkm</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Published &quot;Over Seventy Important Things&quot;
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/published-over-seventy-important-things.html"/>
-	  <id>https://hbowie.net/blog/published-over-seventy-important-things</id>
-	  <published>2026-01-30T12:00:00Z</published>
-	  <updated>2026-01-30T17:22:11Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>My new web book, at AboutHumans.net, now catalogs over seventy Important Things to Know About Humans! This is a crazy number, because we usually oversimplify our understandings of our own natures to fit into some straightforward models. But we are complex beasts! </p> 
-		  <p><a href="https://abouthumans.net/over-seventy-important-things.html">abouthumans.net/over-seventy-important-things.html</a></p>
-		  <p>#Humanism</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Released Notenik Version 18.3.0
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-18-3-0.html"/>
-	  <id>https://hbowie.net/blog/released-notenik-version-18-3-0</id>
-	  <published>2026-01-29T12:00:00Z</published>
-	  <updated>2026-01-29T21:16:02Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>Various and sundry improvements including some new/enhanced provisions for outlining. Also a new starter pack focused on use of the PARA organizational method (making good use of outlining). </p> 
-		  <p><a href="https://notenik.app/kb/version-18.3.0.html">notenik.app/kb/version-18.3.0.html</a></p>
-		  <p>#Notenik #Pkm</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Published &quot;New Speedway Boogie&quot;
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/published-new-speedway-boogie.html"/>
-	  <id>https://hbowie.net/blog/published-new-speedway-boogie</id>
-	  <published>2026-01-16T12:00:00Z</published>
-	  <updated>2026-01-16T21:18:26Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>&#8220;New Speedway Boogie&#8221; is a song prompted by the tragedy at Altamont over fifty years ago, but it has plenty of meaning for us today as well. </p> 
-		  <p><a href="https://hbowie.net/writings/new-speedway-boogie.html">hbowie.net/writings/new-speedway-boogie.html</a></p>
-		  <p>#GratefulDead #Songs</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Released Notenik Version 18.2.0
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-18-2-0.html"/>
-	  <id>https://hbowie.net/blog/released-notenik-version-18-2-0</id>
-	  <published>2026-01-07T12:00:00Z</published>
-	  <updated>2026-01-16T21:15:54Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>Added new Markdown commands to generate useful HTML head metadata when exporting a Web Book as a site. </p> 
-		  <p><a href="https://notenik.app/kb/version-18.2.0.html">notenik.app/kb/version-18.2.0.html</a></p>
-		  <p>#Notenik #Pkm</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Released Notenik Version 18.1.0
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-18-1-0.html"/>
-	  <id>https://hbowie.net/blog/released-notenik-version-18-1-0</id>
-	  <published>2025-12-12T12:00:00Z</published>
-	  <updated>2025-12-15T17:28:29Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>Additional improvements targeted on web book publishing. </p> 
-		  <p><a href="https://notenik.app/kb/version-18.1.0.html">notenik.app/kb/version-18.1.0.html</a></p>
-		  <p>#Notenik #Pkm</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Finished reading *The Hunter* by Tana French
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/finished-reading-the-hunter-by-tana-french.html"/>
-	  <id>https://hbowie.net/blog/finished-reading-the-hunter-by-tana-french</id>
-	  <published>2025-12-01T12:00:00Z</published>
-	  <updated>2025-12-02T01:23:40Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>This is a sequel to <em>The Searcher</em>, featuring the same characters. Pretty good, but not quite as fun as the first book, since we already know the main characters, and they don&#8217;t evolve a whole lot in this book. </p> 
-		  <p>rating: &#9733;&#9733;&#9733;</p>
-		  <p><a href="https://www.theguardian.com/books/2024/mar/11/the-hunter-by-tana-french-review-sequel-to-the-searcher">www.theguardian.com/books/2024/mar/11/the-hunter-by-tana-...</a></p>
-		  <p>#Books</p>
-		  ]]>
-	  </content>
-	</entry>
-	<entry>
-		<title>
-			Released Notenik Version 18.0.0
-		</title>
-	  <link rel="alternate" type="text/html" href="https://hbowie.net/blog/posts/released-notenik-version-18-0-0.html"/>
-	  <id>https://hbowie.net/blog/released-notenik-version-18-0-0</id>
-	  <published>2025-11-14T12:00:00Z</published>
-	  <updated>2025-11-14T18:25:38Z</updated>
-	  <author>
-			<name>Herb Bowie</name>
-			<uri>https://hbowie.net/</uri>
-	   </author>
-	  <content type="html" xml:base="https://hbowie.net/" xml:lang="en">
-		  <![CDATA[<p>Further improvements mostly focused on web book publishing. </p> 
-		  <p><a href="https://notenik.app/kb/version-18.0.0.html">notenik.app/kb/version-18.0.0.html</a></p>
-		  <p>#Notenik #Pkm</p>
 		  ]]>
 	  </content>
 	</entry>
