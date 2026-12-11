@@ -24,6 +24,7 @@ USA	usa.html	4	quotes	We bludgeon one another with facts and theories	Henry Mill
 USA	usa.html	4	quotes	We love America in a James Baldwin kind of way	Megan Rapinoe
 aging	aging.html	4	quotes	How to Grow Old	Bertrand Russell
 aging	aging.html	4	quotes	On Turning Eighty	Henry Miller
+art	art.html	4	quotes	All literary activity	Goethe
 art	art.html	4	quotes	Art and Spirit	Ken Wilber
 art	art.html	4	quotes	Art has to transform life itself	Lawrence Ferlinghetti
 art	art.html	4	quotes	Art is a Hammer	Bertolt Brecht
@@ -627,6 +628,7 @@ love	love.html	4	quotes	The World is a Wonderfully Weird Place	Tom Robbins
 meaning	meaning.html	4	quotes	Before I started school striking	Greta Thunberg
 meaning	meaning.html	4	quotes	Human life is complicated	Tyler Cowen
 meaning	meaning.html	4	quotes	Liberation from the tasks that had given meaning to life	Jonathan Franzen
+meaning	meaning.html	4	quotes	Living to a Code	Robert B. Parker
 meaning	meaning.html	4	quotes	Meaningful Activities	Paul Bloom
 meaning	meaning.html	4	quotes	We are here on Earth to fart around	Kurt Vonnegut
 meaning	meaning.html	4	quotes	What makes an activity meaningful?	Paul Bloom
